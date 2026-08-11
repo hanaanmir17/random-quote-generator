@@ -9,3 +9,7 @@ Open `index.html` in any browser, or enable GitHub Pages on this repo to host it
 ## Author
 
 Hanaan Mir
+
+## License
+
+MIT
