@@ -65,8 +65,13 @@
     { text: "You miss 100% of the shots you don't take.", author: "Wayne Gretzky" }
   ];
 
+  let current = null;
+
   function newQuote() {
-    const q = quotes[Math.floor(Math.random() * quotes.length)];
+    // Leave out the quote on screen, so every click shows a different one.
+    const others = quotes.filter(quote => quote !== current);
+    const q = others[Math.floor(Math.random() * others.length)];
+    current = q;
     document.getElementById("quote").textContent = `"${q.text}"`;
     document.getElementById("author").textContent = `- ${q.author}`;
   }
